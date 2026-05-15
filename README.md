@@ -57,7 +57,7 @@ The project focuses on identifying and mitigating the following hallucination ty
 
 # Dataset
 
-A parallel Java–C# dataset containing approximately **10,295 aligned code pairs** is used for training and evaluation.
+A parallel Java–C# dataset containing approximately **10,295 aligned code pairs** is used for training.
 
 To support hallucination-aware learning, an augmented dataset containing artificially injected hallucinations was created. The hallucinations were generated using LLM-based perturbation strategies and categorized into multiple semantic error types.
 
@@ -68,7 +68,7 @@ To support hallucination-aware learning, an augmented dataset containing artific
 
 For hallucination classification:
 - Total Samples: ~19,954
-- Validation Samples: 1,996
+- test Samples: 499 (dataset name Testing)
 
 ---
 
